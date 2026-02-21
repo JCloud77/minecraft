@@ -1,0 +1,8 @@
+-xc++
+-Iinclude
+-Ithird_party
+-Ithird_party/glad/include
+-Ithird_party/glm
+-Ithird_party/glfw/include
+-std=c++17
+-DGLFW_INCLUDE_NONE
